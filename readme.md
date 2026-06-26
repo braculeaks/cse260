@@ -18,6 +18,7 @@
 1. Download These files + Central Practice Sheet linked inside, @ Semester End
     - PBK: https://docs.google.com/spreadsheets/d/1Uj94df76GCsvKWe4XQTT7T7hrLy5lG0o6QgTT3_fYtE 
     - NLH: https://docs.google.com/spreadsheets/d/1qU1ST61HOC_g2XFUbk0H5UmouV59Igw6zFJndxx2YjY
+    - Pirate Download-Locked PDFs (e.g. PBK Handouts)
 
 ### How to get CGPA 4.0?
 1. Take PBK/RFF/NLH/DZK as faculty
