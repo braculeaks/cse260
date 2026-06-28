@@ -15,18 +15,23 @@
 
 
 ### todo
-1. Download These files + Central Practice Sheet linked inside, @ Semester End
-    - PBK: https://docs.google.com/spreadsheets/d/1Uj94df76GCsvKWe4XQTT7T7hrLy5lG0o6QgTT3_fYtE 
-    - NLH: https://docs.google.com/spreadsheets/d/1qU1ST61HOC_g2XFUbk0H5UmouV59Igw6zFJndxx2YjY
-    - Pirate Download-Locked PDFs (e.g. PBK Handouts)
+1. Download These files
+    - PBK               : [🔗][PBK.sheet]
+    - NLH               : [🔗][NLH.sheet]
+    - Grab [ASAP] (PBK Handouts)
+    - Grab NLH Notes @ Semester End
+    - Grab Central Practice Sheet + KMAP PSet
+    - Download the Lecture Videos @ Semester End
 
 ### How to get CGPA 4.0?
 1. Take PBK/RFF/NLH/DZK as faculty
     - AFQ Gives 5x larger assignment than others 
+    - TWK Doesn't have online Class Recordings
 2. Don't miss classes.
     - Attend RFF/PBK sections even if you are in other sections 
 3. Follow These Lecture Plans
-    - 
+    - PBK               : [🔗][PBK.sheet]
+    - NLH               : [🔗][NLH.sheet]
     - Watch Lectures Videos from links inside, if you miss any classes
 4. Solve pastYear Assignments, Quiz
 5. Solve practiceSheet only after that
@@ -34,28 +39,128 @@
 
 ### Links
 - https://sites.google.com/bracu.ac.bd/cse260
-- https://cseplayground.com/digitallogicdesign
-- PBK: https://docs.google.com/spreadsheets/d/1Uj94df76GCsvKWe4XQTT7T7hrLy5lG0o6QgTT3_fYtE
-- NLH: https://docs.google.com/spreadsheets/d/1qU1ST61HOC_g2XFUbk0H5UmouV59Igw6zFJndxx2YjY
-- Central PracticeSheet: https://docs.google.com/document/d/11NDoYnMbQZL1S-FPfaVEi3adPGdRFja54bYLnvLvJjE/edit?tab=t.0
-- Central KMAP: https://docs.google.com/document/d/1eJ2ItIDALeGNAVn1iUGjXkjEJCbmhoYA0LH2RHIP8rc/edit?tab=t.0
+- Tools:
+    - BRACU csePlayground: https://cseplayground.com/digitallogicdesign
+    - PBK Suggestions: 
+        - Numbet System .apk: https://drive.google.com/file/d/18boO7iZ9JRfjkBwvTSEgV4vyi51Y8ifO/view
+        - https://play.google.com/store/apps/details?id=hashan.haze.booleantt
+        - https://play.google.com/store/apps/details?id=com.vkpapps.booleanalgebra
+        - https://play.google.com/store/apps/details?id=karnagh.ammsoft.karnagh
+        - https://play.google.com/store/apps/details?id=nrapps.android.digitalcalculator
+
+- PBK               : [🔗][PBK.sheet]
+- NLH               : [🔗][NLH.sheet]
+- NLH.Drive         : [🔗][NLH.drive]
+- MDF.Drive         : [🔗][MDF.drive]
+- AFQ               : [🔗][AFQ.sheet]
+- 0.DZK.Plan        : [🔗][0.DZK.plan]
+- 1.slides          : [🔗][1.slides]
+- 2.practiceSheet   : [🔗][2.practiceSheet]
+- 2.pSet.KMAP       : [🔗][2.pSet.KMAP]
+- Marks
+    - RFF           : [🔗][RFF.marks]
+
+[PBK.sheet]: https://docs.google.com/spreadsheets/d/1Uj94df76GCsvKWe4XQTT7T7hrLy5lG0o6QgTT3_fYtE
+[NLH.sheet]: https://docs.google.com/spreadsheets/d/1qU1ST61HOC_g2XFUbk0H5UmouV59Igw6zFJndxx2YjY
+[NLH.drive]: https://drive.google.com/drive/folders/142_IsM7g5wxxYkpuRVykgiMZ-EoiKdY9
+[MDF.drive]: https://drive.google.com/drive/folders/1wGM83BewXlXINFZpRpJY9faSji8RhZTR
+[AFQ.sheet]: https://docs.google.com/spreadsheets/d/1dceAGE7J9d2FpVk6DQJSvN1SrKUe6Fv7Uppwd1q47NE
+[RFF.marks]: https://docs.google.com/spreadsheets/d/1Gp5cGF8rFiqYJO87gnUCk0Pw8fYY7Ve0M-TIc37ce1M/
+
+[0.DZK.plan]: https://docs.google.com/spreadsheets/d/1k8foXF1E_uOMZKHcOCBY287FkDKZ2joqVteUQV_1zWE
+[1.slides]: https://drive.google.com/drive/folders/1pqhovEa8UT9gy4JNpfEY2JNzQCW08A4K
+[2.practiceSheet]: https://docs.google.com/document/d/11NDoYnMbQZL1S-FPfaVEi3adPGdRFja54bYLnvLvJjE/edit?tab=t.0
+[2.pSet.KMAP]: https://docs.google.com/document/d/1eJ2ItIDALeGNAVn1iUGjXkjEJCbmhoYA0LH2RHIP8rc/edit?tab=t.0
+
+
+
+
+
+
+
+
+
+
 
 ### 1.0.videos
 1. Official Playlists by [DZK]: Dewan Ziaul Karim
-    - Full Playlist: https://www.youtube.com/playlist?list=PLTlXQu_162Qi4Bi8S5UskgcVgBhy0wXpg
-    - SubChapter Divided:
-        1. https://www.youtube.com/playlist?list=PLTlXQu_162QhcdcK-w07IrA3UDX2TQE58
-        2. https://www.youtube.com/playlist?list=PLTlXQu_162QjqJs-CgzCWmhiebkWzPC7v
-        3. Part 1: https://www.youtube.com/playlist?list=PLTlXQu_162Qh1QzZVBf2IcKw_0GJneWhN, Part 2: https://www.youtube.com/playlist?list=PLTlXQu_162Qg8-oRqv_iGYHSz2XrfUc51
-        4. https://www.youtube.com/playlist?list=PLTlXQu_162QhKlqpdGMIYWCA8EYPRgbwq
-        5. https://www.youtube.com/playlist?list=PLTlXQu_162Qjgqwuxm7Kd3_w-tmP2_JRY
-        6. https://www.youtube.com/playlist?list=PLTlXQu_162Qhr6NmReMz9KYq5dHG87jKK
-        7. https://www.youtube.com/playlist?list=PLTlXQu_162QghsvAUK904sXFizVy3vLeZ
-        8. https://www.youtube.com/playlist?list=PLTlXQu_162Qjt-5TolB4hkTNxxVmlAzJo
-        9. https://www.youtube.com/playlist?list=PLTlXQu_162QjB63z2J5k10jeUjxpnzbYD
-        10. https://www.youtube.com/playlist?list=PLTlXQu_162QimPU8MXASenNO9KwSsmbN5
-   
-2. [MSMA] Md. Shamim Mia ------------------------- (Spring 2026): https://www.youtube.com/playlist?list=PLjneqPwSGwd-XZWgfPV1b_V0MOlSkoT1A
+    - Playlist (new): [🔗][DZK.new]
+    - Playlist (old): [🔗][DZK.old]
+    - SubChapter Divided: [1][DZK.1] ➖ [2][DZK.2] ➖ [3.1][DZK.3.1] ➖ [3.2][DZK.3.2] ➖ [4][DZK.4] ➖ [5][DZK.5] ➖ [6][DZK.6] ➖ [7][DZK.7] ➖ [8][DZK.8] ➖ [9][DZK.9] ➖ [10][DZK.10]
+
+2. [PBK] Partha Bhoumik
+    - REYSort: [🔗][PBK.reySort]
+    - ChapterWise: [1][PBK.1] ➖ [2][PBK.2] ➖ [3][PBK.3] ➖ [5][PBK.5] ➖ [6][PBK.6] ➖ [8][PBK.8] ➖ [9][PBK.9] ➖ [10][PBK.10]
+    - (Fall 2023 Labs): [🔗][PBK.fa23.labs]
+    - (Summer 2025)   : [🔗][PBK.su25]
+
+3. [MSMA] Md. Shamim Mia ------------------------- (Spring 2026): [🔗][MSMA.sp26]
+4. [NLH] Niloy Farhan ---------------------------- (Spring 2026): [🔗][NLH.sp26]
+5. [MAJIJ] Majisha Jahan Disha ------------------- (Spring 2026): [🔗][MAJIJ.sp26]
+6. [ADD] Ayesha Siddika -------------------------- (Spring 2026): [🔗][ADD.sp26]
+7. [MDF] Mohammad Fahim -------------------------- (24/25/26):    [🔗][MDF.rec]
+8. [LMI] Lamia Israt ----------------------------- (25/26):       [🔗][LMI.rec]
+9. [AFQ] Mohammed Ashfaqul Haque ----------------- (Drive):       [🔗][AFQ.rec]
+
+10. [DZK] Dewan Ziaul Karim ----------------------- (Spring 2022): [🔗][DZK.sp22]
+11. [DZK] Dewan Ziaul Karim ----------------------- 2023/24/25/26: [🔗][DZK.23242526]
+
+12. Make a Playlist from Videos from here
+    - https://www.youtube.com/@msb-r8r
+    - https://www.youtube.com/@yeasinfiyaz
+
+
+[PBK.reySort]: https://www.youtube.com/playlist?list=PLN06mIZSyzbY
+
+[PBK.1]: https://www.youtube.com/playlist?list=PLKyFAP_ydM16JdavGXLKFgAw9umV3l7gA
+[PBK.2]: https://www.youtube.com/playlist?list=PLKyFAP_ydM16Gg0HJcYfH3HmI7sBsGgBq
+[PBK.3]: https://www.youtube.com/playlist?list=PLKyFAP_ydM14amZrAVM39Jkfcy8NNCsv2
+[PBK.5]: https://www.youtube.com/playlist?list=PLKyFAP_ydM178gGbMPryICDuPONC3AdYX
+[PBK.6]: https://www.youtube.com/playlist?list=PLKyFAP_ydM16ATwtVluXEGhASafyc3Pil
+[PBK.8]: https://www.youtube.com/playlist?list=PLKyFAP_ydM174IEIq6ykXc90jX1jbtMN6
+[PBK.9]: https://www.youtube.com/playlist?list=PLKyFAP_ydM15tNCv4Kqp4SPpxWuRlpbxl
+[PBK.10]: https://www.youtube.com/playlist?list=PLKyFAP_ydM15J1W2wLNwq2ZhzcE-mGkWH
+
+[PBK.fa23.labs]: https://www.youtube.com/playlist?list=PLKyFAP_ydM14uc5vCVP7L_zhfP6DEOKVl
+[PBK.su25]: https://www.youtube.com/playlist?list=PLKyFAP_ydM14JnGrlsEOvr6mdgX2mU-j9
+
+
+
+[MSMA.sp26]: https://www.youtube.com/playlist?list=PLjneqPwSGwd-XZWgfPV1b_V0MOlSkoT1A
+[NLH.sp26]: https://www.youtube.com/playlist?list=PLitI121Py8yfMNp0ilNEMxh4jeX_Yl0qr
+[MAJIJ.sp26]: https://www.youtube.com/playlist?list=PL_JxEcXDe0bcrFJsnqKr-l3dNx1gukRW3
+[ADD.sp26]: https://www.youtube.com/playlist?list=PL84YfmVcx3b3IJ7hxI7pum-xdPdMlFbc-
+[MDF.rec]: https://www.youtube.com/playlist?list=PL9ueOBTaM3jQ1TEZaNe2F22vMRwX4Voj4
+[LMI.rec]: https://www.youtube.com/@lamiahisrat4110
+[AFQ.rec]: https://drive.google.com/drive/folders/17O28ihgE1_AlwuBl8baaU22UxZo9U1Kt
+
+[DZK.sp22]: https://www.youtube.com/playlist?list=PLzzYtJMBTYCcVH56uHLz0f7eJI0JNAEyQ
+[DZK.23242526]: https://www.youtube.com/playlist?list=PLTlXQu_162QgiaaI7zrjIH8t1U3ON30ow
+
+
+
+[DZK.new]: https://www.youtube.com/playlist?list=PLTlXQu_162Qi4Bi8S5UskgcVgBhy0wXpg
+[DZK.old]: https://www.youtube.com/playlist?list=PLCh3_NUqW7_IKB3PUO9ejeQVujN0SNFtB
+
+[DZK.1]: https://www.youtube.com/playlist?list=PLTlXQu_162QhcdcK-w07IrA3UDX2TQE58
+[DZK.2]: https://www.youtube.com/playlist?list=PLTlXQu_162QjqJs-CgzCWmhiebkWzPC7v
+[DZK.3.1]: https://www.youtube.com/playlist?list=PLTlXQu_162Qh1QzZVBf2IcKw_0GJneWhN
+[DZK.3.2]: https://www.youtube.com/playlist?list=PLTlXQu_162Qg8-oRqv_iGYHSz2XrfUc51
+[DZK.4]: https://www.youtube.com/playlist?list=PLTlXQu_162QhKlqpdGMIYWCA8EYPRgbwq
+[DZK.5]: https://www.youtube.com/playlist?list=PLTlXQu_162Qjgqwuxm7Kd3_w-tmP2_JRY
+[DZK.6]: https://www.youtube.com/playlist?list=PLTlXQu_162Qhr6NmReMz9KYq5dHG87jKK
+[DZK.7]: https://www.youtube.com/playlist?list=PLTlXQu_162QghsvAUK904sXFizVy3vLeZ
+[DZK.8]: https://www.youtube.com/playlist?list=PLTlXQu_162Qjt-5TolB4hkTNxxVmlAzJo
+[DZK.9]: https://www.youtube.com/playlist?list=PLTlXQu_162QjB63z2J5k10jeUjxpnzbYD
+[DZK.10]: https://www.youtube.com/playlist?list=PLTlXQu_162QimPU8MXASenNO9KwSsmbN5
+
+
+
+
+
+
+
+
 
 ### Past Year Lab Reports & Projects
 1. I Copy Pasted some inside `2.labs`
