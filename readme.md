@@ -59,20 +59,35 @@
 - 2.pSet.KMAP       : [🔗][2.pSet.KMAP]
 - Marks
     - RFF           : [🔗][RFF.marks]
+- Quiz / Assignment / Drive
+    1. DZK : [quiz][DZK.quiz] [assignment][DZK.ass]
+    2. NLH : [sheet][NLH.sheet] [drive][NLH.drive]
+    3. MSMA: [quiz+assignment][MSMA.quiz]
+    4. PBK : [quiz][PBK.quiz]
+    5. ADD : [drive][ADD.drive]
+    6. AFQ : [sheet][AFQ.sheet]
+    7. RFF : [quiz+assignment][RFF.quiz]
+    8. MDF : [drive][MDF.drive]
 
 [PBK.sheet]: https://docs.google.com/spreadsheets/d/1Uj94df76GCsvKWe4XQTT7T7hrLy5lG0o6QgTT3_fYtE
 [NLH.sheet]: https://docs.google.com/spreadsheets/d/1qU1ST61HOC_g2XFUbk0H5UmouV59Igw6zFJndxx2YjY
 [NLH.drive]: https://drive.google.com/drive/folders/142_IsM7g5wxxYkpuRVykgiMZ-EoiKdY9
-[MDF.drive]: https://drive.google.com/drive/folders/1wGM83BewXlXINFZpRpJY9faSji8RhZTR
 [AFQ.sheet]: https://docs.google.com/spreadsheets/d/1dceAGE7J9d2FpVk6DQJSvN1SrKUe6Fv7Uppwd1q47NE
-[RFF.marks]: https://docs.google.com/spreadsheets/d/1Gp5cGF8rFiqYJO87gnUCk0Pw8fYY7Ve0M-TIc37ce1M/
 
 [0.DZK.plan]: https://docs.google.com/spreadsheets/d/1k8foXF1E_uOMZKHcOCBY287FkDKZ2joqVteUQV_1zWE
 [1.slides]: https://drive.google.com/drive/folders/1pqhovEa8UT9gy4JNpfEY2JNzQCW08A4K
 [2.practiceSheet]: https://docs.google.com/document/d/11NDoYnMbQZL1S-FPfaVEi3adPGdRFja54bYLnvLvJjE/edit?tab=t.0
 [2.pSet.KMAP]: https://docs.google.com/document/d/1eJ2ItIDALeGNAVn1iUGjXkjEJCbmhoYA0LH2RHIP8rc/edit?tab=t.0
 
+[RFF.marks]: https://docs.google.com/spreadsheets/d/1Gp5cGF8rFiqYJO87gnUCk0Pw8fYY7Ve0M-TIc37ce1M/
 
+[DZK.quiz]: https://drive.google.com/drive/folders/15pPlBawoXw10NRokywPK-fk34hdJJt-1
+[DZK.ass]: https://drive.google.com/drive/folders/1JtQwALK_F3vXwosPNXvW20jbxNvno4wr
+[MSMA.quiz]: https://drive.google.com/drive/folders/1eXmEqEy3KFBi3a0-cHxoJf_-orWAbGUB
+[PBK.quiz]: https://drive.google.com/drive/folders/1_4MFiCe5ZCuwGdTXwwikk8yd51kMc7yn?usp=sharing
+[ADD.drive]: https://drive.google.com/drive/folders/1QgzslrUbIfpwbfgM7QzORXMW0Q7dcKJw
+[RFF.quiz]: https://drive.google.com/drive/folders/1U-MECld0OJ0UOMlSeLUKiIxtd0EqfdtO
+[MDF.drive]: https://drive.google.com/drive/folders/1wGM83BewXlXINFZpRpJY9faSji8RhZTR
 
 
 
@@ -104,8 +119,9 @@
 
 10. [DZK] Dewan Ziaul Karim ----------------------- (Spring 2022): [🔗][DZK.sp22]
 11. [DZK] Dewan Ziaul Karim ----------------------- 2023/24/25/26: [🔗][DZK.23242526]
+12. Anika Tahsin (Student made Playlist) ---------- 2022         : [🔗][DZK.old]
 
-12. Make a Playlist from Videos from here
+13. Make a Playlist from Videos from here
     - https://www.youtube.com/@msb-r8r
     - https://www.youtube.com/@yeasinfiyaz
 
