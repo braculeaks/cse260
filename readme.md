@@ -6,7 +6,7 @@
 
 <h2  style="font-size: 1.25em;margin-top: 30px;" align=center>  Lab Section 5B              </h2>
 <div style="font-size: 0.85em;margin-top:-14px;" align=center>  [PBK] Partha Bhoumik        </div>
-<div style="font-size: 0.85em;margin-top:  0px;" align=center>  [TBA]                       </div>
+<div style="font-size: 0.85em;margin-top:  0px;" align=center>  [NQM] Nafiz Ishtiaque Mahee </div>
 <div style="font-size: 0.85em;margin-top:  0px;" align=center>  Tuesday, 8:00am (3hours)    </div>
 
 <h2  style="font-size: 1.25em;margin-top: 30px;" align=center>  Theory Section 5                          </h2>
@@ -15,27 +15,27 @@
 
 
 ### todo
-1. Download These files
-    - PBK               : [🔗][PBK.sheet]
-    - NLH               : [🔗][NLH.sheet]
-    - Grab [ASAP] (PBK Handouts)
-    - Grab NLH Notes @ Semester End
-    - Grab Central Practice Sheet + KMAP PSet
-    - Download the Lecture Videos @ Semester End
+1. Grab @ Semester End
+    - (PBK Handouts)
+    - NLH Notes
+    - Central Practice Sheet + KMAP PSet
+    - Download the Lecture Videos
 
 ### How to get CGPA 4.0?
-1. Take PBK/RFF/NLH/DZK as faculty
+1. Take PBK/NLH/DZK as faculty 
     - AFQ Gives 5x larger assignment than others 
     - TWK Doesn't have online Class Recordings
+    - AFQ, TWK > RFF
 2. Don't miss classes.
-    - Attend RFF/PBK sections even if you are in other sections 
+    - Attend PBK/NLH sections even if you are in other sections 
 3. Follow These Lecture Plans
     - PBK               : [🔗][PBK.sheet]
     - NLH               : [🔗][NLH.sheet]
     - Watch Lectures Videos from links inside, if you miss any classes
-4. Solve pastYear Assignments, Quiz
-5. Solve practiceSheet only after that
-6. Solve pastYear examQuestions
+4. Practice Sequence
+    1. Solve pastYear Assignments, Quiz
+    2. Solve central pset only after that
+    3. Solve pastYear examQuestions
 
 ### Links
 - https://sites.google.com/bracu.ac.bd/cse260
@@ -50,45 +50,65 @@
 
 - PBK               : [🔗][PBK.sheet]
 - NLH               : [🔗][NLH.sheet]
-- NLH.Drive         : [🔗][NLH.drive]
-- MDF.Drive         : [🔗][MDF.drive]
 - AFQ               : [🔗][AFQ.sheet]
+- 
+- NLH.Drive         : [🔗][NLH.drive]
+- ADD.Drive         : [🔗][ADD.drive]
+- MDF.Drive         : [🔗][MDF.drive]
+- 
 - 0.DZK.Plan        : [🔗][0.DZK.plan]
 - 1.slides          : [🔗][1.slides]
 - 2.practiceSheet   : [🔗][2.practiceSheet]
 - 2.pSet.KMAP       : [🔗][2.pSet.KMAP]
 - Marks
     - RFF           : [🔗][RFF.marks]
-- Quiz / Assignment / Drive
-    1. DZK : [quiz][DZK.quiz] [assignment][DZK.ass]
-    2. NLH : [sheet][NLH.sheet] [drive][NLH.drive]
-    3. MSMA: [quiz+assignment][MSMA.quiz]
-    4. PBK : [quiz][PBK.quiz]
-    5. ADD : [drive][ADD.drive]
-    6. AFQ : [sheet][AFQ.sheet]
-    7. RFF : [quiz+assignment][RFF.quiz]
-    8. MDF : [drive][MDF.drive]
+    - FIC           : [🔗][FIC.marks]
+    - MAO           : [🔗][MAO.marks]
+    - ADD           : [16A][ADD.16A] [16B][ADD.16B]
+- Quiz & Assignment ANSWERS
+    1. MSMA: [quiz+assignment][MSMA.ans]
+    2. PBK : [quiz+assignment][PBK.ans]
+    3. RFF : [quiz+assignment][RFF.ans]
+    4. DZK : [quiz][DZK.ans.quiz] [assignment][DZK.ans.ass]
+    5. MAO : [quiz][MAO.ans.quiz]
+    6. MAJIJ : [docx][MAJIJ.docs]
+
+========================================================================================================================
 
 [PBK.sheet]: https://docs.google.com/spreadsheets/d/1Uj94df76GCsvKWe4XQTT7T7hrLy5lG0o6QgTT3_fYtE
 [NLH.sheet]: https://docs.google.com/spreadsheets/d/1qU1ST61HOC_g2XFUbk0H5UmouV59Igw6zFJndxx2YjY
-[NLH.drive]: https://drive.google.com/drive/folders/142_IsM7g5wxxYkpuRVykgiMZ-EoiKdY9
 [AFQ.sheet]: https://docs.google.com/spreadsheets/d/1dceAGE7J9d2FpVk6DQJSvN1SrKUe6Fv7Uppwd1q47NE
+
+[NLH.drive]: https://drive.google.com/drive/folders/142_IsM7g5wxxYkpuRVykgiMZ-EoiKdY9
+[ADD.drive]: https://drive.google.com/drive/folders/1QgzslrUbIfpwbfgM7QzORXMW0Q7dcKJw
+[MDF.drive]: https://drive.google.com/drive/folders/1wGM83BewXlXINFZpRpJY9faSji8RhZTR
+
+[MAJIJ.docs]: https://docs.google.com/document/d/1pafnNVd_ZyBB525BOSLpSDSonRmvjPQT4GHLd_ZhMbY
+
+========================================================================================================================
+
+[MAO.ans.quiz]: https://drive.google.com/drive/folders/1V7Uv3UYhfxP0UW3WVlIHjqrSdDZaHf1u
+[DZK.ans.quiz]: https://drive.google.com/drive/folders/15pPlBawoXw10NRokywPK-fk34hdJJt-1
+[DZK.ans.ass]: https://drive.google.com/drive/folders/1JtQwALK_F3vXwosPNXvW20jbxNvno4wr
+
+[MSMA.ans]: https://drive.google.com/drive/folders/1eXmEqEy3KFBi3a0-cHxoJf_-orWAbGUB
+[PBK.ans]: https://drive.google.com/drive/folders/1_4MFiCe5ZCuwGdTXwwikk8yd51kMc7yn
+[RFF.ans]: https://drive.google.com/drive/folders/1U-MECld0OJ0UOMlSeLUKiIxtd0EqfdtO
+
+========================================================================================================================
 
 [0.DZK.plan]: https://docs.google.com/spreadsheets/d/1k8foXF1E_uOMZKHcOCBY287FkDKZ2joqVteUQV_1zWE
 [1.slides]: https://drive.google.com/drive/folders/1pqhovEa8UT9gy4JNpfEY2JNzQCW08A4K
 [2.practiceSheet]: https://docs.google.com/document/d/11NDoYnMbQZL1S-FPfaVEi3adPGdRFja54bYLnvLvJjE/edit?tab=t.0
 [2.pSet.KMAP]: https://docs.google.com/document/d/1eJ2ItIDALeGNAVn1iUGjXkjEJCbmhoYA0LH2RHIP8rc/edit?tab=t.0
 
+========================================================================================================================
+
 [RFF.marks]: https://docs.google.com/spreadsheets/d/1Gp5cGF8rFiqYJO87gnUCk0Pw8fYY7Ve0M-TIc37ce1M/
-
-[DZK.quiz]: https://drive.google.com/drive/folders/15pPlBawoXw10NRokywPK-fk34hdJJt-1
-[DZK.ass]: https://drive.google.com/drive/folders/1JtQwALK_F3vXwosPNXvW20jbxNvno4wr
-[MSMA.quiz]: https://drive.google.com/drive/folders/1eXmEqEy3KFBi3a0-cHxoJf_-orWAbGUB
-[PBK.quiz]: https://drive.google.com/drive/folders/1_4MFiCe5ZCuwGdTXwwikk8yd51kMc7yn?usp=sharing
-[ADD.drive]: https://drive.google.com/drive/folders/1QgzslrUbIfpwbfgM7QzORXMW0Q7dcKJw
-[RFF.quiz]: https://drive.google.com/drive/folders/1U-MECld0OJ0UOMlSeLUKiIxtd0EqfdtO
-[MDF.drive]: https://drive.google.com/drive/folders/1wGM83BewXlXINFZpRpJY9faSji8RhZTR
-
+[FIC.marks]: https://docs.google.com/spreadsheets/d/1EMoSujGb5RzwuMulKx4aY6T4hoMK7W3PWxt7zGOYUaA/
+[MAO.marks]: https://docs.google.com/spreadsheets/d/16slsIsGry5diPI9NznlFdOwJQW8LryCW
+[ADD.16A]: https://docs.google.com/spreadsheets/d/1qISuzsz35pKrWoIgfkxC2GIcyqXyLSvx2EwpmiQ59QE/edit?gid=0#gid=0
+[ADD.16B]: https://docs.google.com/spreadsheets/d/1WqHkBQwVW6yhNoKtcSORlymmLCdcMflgOyCstRDthis/edit?gid=0#gid=
 
 
 
