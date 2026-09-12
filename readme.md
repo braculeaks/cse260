@@ -16,16 +16,21 @@
 
 ### todo
 1. Grab @ Semester End
-    - (PBK Handouts)
-    - NLH Notes
-    - Central Practice Sheet + KMAP PSet
-    - Download the Lecture Videos
+    - ~~(PBK Handouts)~~
+    - ~~NLH Notes~~
+    - ~~Central Practice Sheet + KMAP PSet~~
+    - ~~PBK, NLH SpreadSheets~~
+    - MAJIJ, LMI Docs
+    - Marks
+    - ~~Quiz & Assignments~~
+    - Drive Folders (Down Below)
+    - Make a few Demo midTerm & final questions
 
 ### How to get CGPA 4.0?
-1. Take PBK/NLH/DZK as faculty 
-    - AFQ Gives 5x larger assignment than others 
-    - TWK Doesn't have online Class Recordings
-    - AFQ, TWK > RFF
+1. Take really nice faculty
+    - NLH >> MAJIJ/SUE/LMI > PBK > ADD > TWK/MSMA/AFQ > DZK > RFF/MDF
+        - AFQ Gives 5x larger assignment than others 
+        - TWK Doesn't have online Class Recordings
 2. Don't miss classes.
     - Attend PBK/NLH sections even if you are in other sections 
 3. Follow These Lecture Plans
@@ -36,11 +41,16 @@
     1. Solve pastYear Assignments, Quiz
     2. Solve central pset only after that
     3. Solve pastYear examQuestions
+        - paowa i jay na, for this course.... 
 
 ### Links
 - https://sites.google.com/bracu.ac.bd/cse260
+- Available LAB Rooms Schedule: https://docs.google.com/spreadsheets/d/1Kf6VryjdZyhrvnOl7KwTNOYCt1cKb0yOz98Iv9POkrQ
 - Tools:
+    - PBK's WIP: https://dlogic-sim.pages.dev/
     - BRACU csePlayground: https://cseplayground.com/digitallogicdesign
+    - https://madformath.com/calculators/digital-systems/karnaugh-maps/karnaugh-map-solver
+    - https://booleanmaster.com/tools
     - PBK Suggestions: 
         - Numbet System .apk: https://drive.google.com/file/d/18boO7iZ9JRfjkBwvTSEgV4vyi51Y8ifO/view
         - https://play.google.com/store/apps/details?id=hashan.haze.booleantt
@@ -55,25 +65,43 @@
 - NLH.Drive         : [🔗][NLH.drive]
 - ADD.Drive         : [🔗][ADD.drive]
 - MDF.Drive         : [🔗][MDF.drive]
+- LMI.Drive         : [🔗][LMI.drive]
+- ASAK.Drive        : [🔗][ASAK.drive]
+- 
+- MAJIJ             : [docx][MAJIJ.docs]
+- LMI               : [docx][LMI.docs]
 - 
 - 0.DZK.Plan        : [🔗][0.DZK.plan]
 - 1.slides          : [🔗][1.slides]
 - 2.practiceSheet   : [🔗][2.practiceSheet]
 - 2.pSet.KMAP       : [🔗][2.pSet.KMAP]
 - Marks
+    - MSMA          : per person only individual grade viewer website
+    - PBK           : per person only individual grade viewer website
+    - LMI           : shared PDF in slack [added midTerm]
+    - MAJIJ         : probably shared grades through email....
+    - AFQ           : probably shared grades through email.... gotta collect from one of the students
+    - NLH           : [🔗][NLH.marks]
     - RFF           : [🔗][RFF.marks]
     - FIC           : [🔗][FIC.marks]
     - MAO           : [🔗][MAO.marks]
+    - TWK           : [🔗][TWK.marks]
+    - MDF           : [🔗][MDF.marks]
+    - MAO           : [🔗][MAO.marks]
+    - ASAK          : [(Private)🔗][ASAK.marks]
+    - DZK           : [(Private)🔗][DZK.marks]
     - ADD           : [16A][ADD.16A] [16B][ADD.16B]
 - Quiz & Assignment ANSWERS
     1. MSMA: [quiz+assignment][MSMA.ans]
     2. PBK : [quiz+assignment][PBK.ans]
-    3. RFF : [quiz+assignment][RFF.ans]
-    4. DZK : [quiz][DZK.ans.quiz] [assignment][DZK.ans.ass]
-    5. MAO : [quiz][MAO.ans.quiz]
-    6. MAJIJ : [docx][MAJIJ.docs]
+    3. ADD : [quiz+assignment][ADD.ans]
+    4. RFF : [quiz+assignment][RFF.ans]
+    5. DZK : [quiz][DZK.ans.quiz] [assignment][DZK.ans.ass]
+    5. AFQ : [quiz][AFQ.ans.quiz] [assignment][AFQ.ans.ass]
+    6. MAO : [quiz][MAO.ans.quiz]
+    7. MAJIJ : [docx][MAJIJ.docs]
 
-========================================================================================================================
+<!--========================================================================================================================-->
 
 [PBK.sheet]: https://docs.google.com/spreadsheets/d/1Uj94df76GCsvKWe4XQTT7T7hrLy5lG0o6QgTT3_fYtE
 [NLH.sheet]: https://docs.google.com/spreadsheets/d/1qU1ST61HOC_g2XFUbk0H5UmouV59Igw6zFJndxx2YjY
@@ -82,31 +110,46 @@
 [NLH.drive]: https://drive.google.com/drive/folders/142_IsM7g5wxxYkpuRVykgiMZ-EoiKdY9
 [ADD.drive]: https://drive.google.com/drive/folders/1QgzslrUbIfpwbfgM7QzORXMW0Q7dcKJw
 [MDF.drive]: https://drive.google.com/drive/folders/1wGM83BewXlXINFZpRpJY9faSji8RhZTR
+[LMI.drive]: https://drive.google.com/drive/folders/1N-o_dNsgc56_x6T7jTzOovh7SSfTFHVR
+[ASAK.drive]: https://drive.google.com/drive/folders/17X7ZGJAh7Ojx1mY4wMW6x_V0iUP2OTHy?usp=drive_link
 
-[MAJIJ.docs]: https://docs.google.com/document/d/1pafnNVd_ZyBB525BOSLpSDSonRmvjPQT4GHLd_ZhMbY
+[MAJIJ.docs]:   https://docs.google.com/document/d/1pafnNVd_ZyBB525BOSLpSDSonRmvjPQT4GHLd_ZhMbY
+[LMI.docs]:     https://docs.google.com/document/d/1Y2qWCrsiOLbgrk8nRIjCTVqT23clai8EZecV-dhx6Q8
 
-========================================================================================================================
+<!--========================================================================================================================-->
 
 [MAO.ans.quiz]: https://drive.google.com/drive/folders/1V7Uv3UYhfxP0UW3WVlIHjqrSdDZaHf1u
 [DZK.ans.quiz]: https://drive.google.com/drive/folders/15pPlBawoXw10NRokywPK-fk34hdJJt-1
 [DZK.ans.ass]: https://drive.google.com/drive/folders/1JtQwALK_F3vXwosPNXvW20jbxNvno4wr
 
-[MSMA.ans]: https://drive.google.com/drive/folders/1eXmEqEy3KFBi3a0-cHxoJf_-orWAbGUB
+[AFQ.ans.quiz]: https://drive.google.com/drive/folders/1NQuMBHFTbOAvDZLSlEeTPMrcZKT3Dr5A
+[AFQ.ans.ass]: https://drive.google.com/drive/folders/1VyzclvYk1SAF4kChd7wUz77k0UrcizG-
+
 [PBK.ans]: https://drive.google.com/drive/folders/1_4MFiCe5ZCuwGdTXwwikk8yd51kMc7yn
+[ADD.ans]: https://drive.google.com/drive/folders/1QgzslrUbIfpwbfgM7QzORXMW0Q7dcKJw
+[MSMA.ans]: https://drive.google.com/drive/folders/1eXmEqEy3KFBi3a0-cHxoJf_-orWAbGUB
 [RFF.ans]: https://drive.google.com/drive/folders/1U-MECld0OJ0UOMlSeLUKiIxtd0EqfdtO
 
-========================================================================================================================
+<!--========================================================================================================================-->
 
 [0.DZK.plan]: https://docs.google.com/spreadsheets/d/1k8foXF1E_uOMZKHcOCBY287FkDKZ2joqVteUQV_1zWE
 [1.slides]: https://drive.google.com/drive/folders/1pqhovEa8UT9gy4JNpfEY2JNzQCW08A4K
 [2.practiceSheet]: https://docs.google.com/document/d/11NDoYnMbQZL1S-FPfaVEi3adPGdRFja54bYLnvLvJjE/edit?tab=t.0
 [2.pSet.KMAP]: https://docs.google.com/document/d/1eJ2ItIDALeGNAVn1iUGjXkjEJCbmhoYA0LH2RHIP8rc/edit?tab=t.0
 
-========================================================================================================================
+<!--========================================================================================================================-->
 
+[NLH.marks]: https://docs.google.com/spreadsheets/d/1zrJ-jsB-1NcyqmvIazuZYx-OlzCBobsEW4NkGKzGqgc
 [RFF.marks]: https://docs.google.com/spreadsheets/d/1Gp5cGF8rFiqYJO87gnUCk0Pw8fYY7Ve0M-TIc37ce1M/
 [FIC.marks]: https://docs.google.com/spreadsheets/d/1EMoSujGb5RzwuMulKx4aY6T4hoMK7W3PWxt7zGOYUaA/
 [MAO.marks]: https://docs.google.com/spreadsheets/d/16slsIsGry5diPI9NznlFdOwJQW8LryCW
+[TWK.marks]: https://docs.google.com/spreadsheets/d/1EiagR0du6ZR26qcMT_5V7jIJEgqxyEtp4dJW4S72Ago
+[MAO.marks]: https://docs.google.com/spreadsheets/d/16slsIsGry5diPI9NznlFdOwJQW8LryCW/edit?gid=858979380#gid=858979380
+
+[DZK.marks]: https://docs.google.com/spreadsheets/d/12DmkINsJNHHVT3-5ixdEjusiTIbjGp7w2i_GmA8x7ZM
+[MDF.marks]: https://docs.google.com/spreadsheets/d/e/2PACX-1vR-a1lj5cErVWW5vUqG7BbQG2hGL8wr9UtLklUNS311JzounbWKy5bNua0QPsQ3NbYBci2BQGBo3wwU/pubhtml
+[ASAK.marks]: https://drive.google.com/drive/folders/17X7ZGJAh7Ojx1mY4wMW6x_V0iUP2OTHy?usp=drive_link
+
 [ADD.16A]: https://docs.google.com/spreadsheets/d/1qISuzsz35pKrWoIgfkxC2GIcyqXyLSvx2EwpmiQ59QE/edit?gid=0#gid=0
 [ADD.16B]: https://docs.google.com/spreadsheets/d/1WqHkBQwVW6yhNoKtcSORlymmLCdcMflgOyCstRDthis/edit?gid=0#gid=
 
@@ -114,34 +157,41 @@
 
 
 
-
+### Must Read Articles
+8. Latches, Flip-Flops, State Diagrams, Clocks, Counters
+    1. https://blog.mbedded.ninja/electronics/circuit-design/digital-logic/latches-and-flip-flops/
+    2. https://www.cs.ucr.edu/~ehwang/courses/cs120b/flipflops.pdf
+    3. https://www.cs.kent.edu/~walker/classes/vlsi.s00/lectures/L06.pdf
+    4. https://web.ece.ucsb.edu/Faculty/Johnson/ECE152A/handouts/L6%20-%20Latches,%20the%20D%20Flip-Flop%20and%20Counter%20Design.pdf
+    5. https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Franger.uta.edu%2F~carroll%2Fcse2341%2Fsummer99%2Fpowerpoint%2520files%2Fchapter_6.ppt&wdOrigin=BROWSELINK
 
 
 ### 1.0.videos
-1. Official Playlists by [DZK]: Dewan Ziaul Karim
-    - Playlist (new): [🔗][DZK.new]
-    - Playlist (old): [🔗][DZK.old]
-    - SubChapter Divided: [1][DZK.1] ➖ [2][DZK.2] ➖ [3.1][DZK.3.1] ➖ [3.2][DZK.3.2] ➖ [4][DZK.4] ➖ [5][DZK.5] ➖ [6][DZK.6] ➖ [7][DZK.7] ➖ [8][DZK.8] ➖ [9][DZK.9] ➖ [10][DZK.10]
+1. PBK + NLH ---- REYSort: [🔗][PBK.reySort]
+2. [NLH] Niloy Farhan ---------------------------- (Spring 2026): [🔗][NLH.sp26]
 
-2. [PBK] Partha Bhoumik
-    - REYSort: [🔗][PBK.reySort]
+3. [PBK] Partha Bhoumik
     - ChapterWise: [1][PBK.1] ➖ [2][PBK.2] ➖ [3][PBK.3] ➖ [5][PBK.5] ➖ [6][PBK.6] ➖ [8][PBK.8] ➖ [9][PBK.9] ➖ [10][PBK.10]
     - (Fall 2023 Labs): [🔗][PBK.fa23.labs]
     - (Summer 2025)   : [🔗][PBK.su25]
 
-3. [MSMA] Md. Shamim Mia ------------------------- (Spring 2026): [🔗][MSMA.sp26]
-4. [NLH] Niloy Farhan ---------------------------- (Spring 2026): [🔗][NLH.sp26]
-5. [MAJIJ] Majisha Jahan Disha ------------------- (Spring 2026): [🔗][MAJIJ.sp26]
-6. [ADD] Ayesha Siddika -------------------------- (Spring 2026): [🔗][ADD.sp26]
-7. [MDF] Mohammad Fahim -------------------------- (24/25/26):    [🔗][MDF.rec]
-8. [LMI] Lamia Israt ----------------------------- (25/26):       [🔗][LMI.rec]
-9. [AFQ] Mohammed Ashfaqul Haque ----------------- (Drive):       [🔗][AFQ.rec]
+4. [MSMA] Md. Shamim Mia -------------------------- (Spring 2026): [🔗][MSMA.sp26]
+5. [MAJIJ] Majisha Jahan Disha -------------------- (Spring 2026): [🔗][MAJIJ.sp26]
+6. [ADD] Ayesha Siddika --------------------------- (Spring 2026): [🔗][ADD.sp26]
+7. [MDF] Mohammad Fahim --------------------------- (24/25/26):    [🔗][MDF.rec]
+8. [LMI] Lamia Israt ------------------------------ (25/26):       [🔗][LMI.rec]
+9. [AFQ] Mohammed Ashfaqul Haque ------------------ (Drive):       [🔗][AFQ.rec]
 
 10. [DZK] Dewan Ziaul Karim ----------------------- (Spring 2022): [🔗][DZK.sp22]
 11. [DZK] Dewan Ziaul Karim ----------------------- 2023/24/25/26: [🔗][DZK.23242526]
 12. Anika Tahsin (Student made Playlist) ---------- 2022         : [🔗][DZK.old]
 
-13. Make a Playlist from Videos from here
+13. Official Playlists by [DZK]: Dewan Ziaul Karim
+    - Playlist (new): [🔗][DZK.new]
+    - Playlist (old): [🔗][DZK.old]
+    - SubChapter Divided: [1][DZK.1] ➖ [2][DZK.2] ➖ [3.1][DZK.3.1] ➖ [3.2][DZK.3.2] ➖ [4][DZK.4] ➖ [5][DZK.5] ➖ [6][DZK.6] ➖ [7][DZK.7] ➖ [8][DZK.8] ➖ [9][DZK.9] ➖ [10][DZK.10]
+
+14. Make a Playlist from Videos from here
     - https://www.youtube.com/@msb-r8r
     - https://www.youtube.com/@yeasinfiyaz
 
