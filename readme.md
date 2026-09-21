@@ -1,16 +1,17 @@
 <div class="REY_ACADEMIA1 REY_ACADEMIA3">
 
+<div style="margin-top: 15px;"></div>
 <h1  style="margin: 0; padding: 0"               align=center>  cse260: Digital Logic Design</h1>
 <div style="font-size: 1.5em; margin-top: -7px;" align=center>  (Summer 2026)               </div>
 <div style="font-size: 1em;   margin-top:  0px;" align=center>  @ BRAC University Bangladesh</div>
 
 <h2  style="font-size: 1.25em;margin-top: 30px;" align=center>  Lab Section 5B              </h2>
-<div style="font-size: 0.85em;margin-top:-14px;" align=center>  [PBK] Partha Bhoumik        </div>
+<div style="font-size: 0.85em;margin-top:-12px;" align=center>  [PBK] Partha Bhoumik        </div>
 <div style="font-size: 0.85em;margin-top:  0px;" align=center>  [NQM] Nafiz Ishtiaque Mahee </div>
 <div style="font-size: 0.85em;margin-top:  0px;" align=center>  Tuesday, 8:00am (3hours)    </div>
 
 <h2  style="font-size: 1.25em;margin-top: 30px;" align=center>  Theory Section 5                          </h2>
-<div style="font-size: 0.85em;margin-top:-14px;" align=center>  [NLH] Niloy Farhan                        </div>
+<div style="font-size: 0.85em;margin-top:-10px;" align=center>  [NLH] Niloy Farhan                        </div>
 <div style="font-size: 0.85em;margin-top:  0px;" align=center>  Monday+Wednesday, 8:00am (1hour20minutes) </div>
 
 
@@ -20,9 +21,9 @@
     - ~~NLH Notes~~
     - ~~Central Practice Sheet + KMAP PSet~~
     - ~~PBK, NLH SpreadSheets~~
-    - MAJIJ, LMI Docs
-    - Marks
+    - ~~MAJIJ, LMI Docs~~
     - ~~Quiz & Assignments~~
+    - Marks [50%]
     - Drive Folders (Down Below)
     - Make a few Demo midTerm & final questions
 
@@ -31,6 +32,7 @@
     - NLH >> MAJIJ/SUE/LMI > PBK > ADD > TWK/MSMA/AFQ > DZK > RFF/MDF
         - AFQ Gives 5x larger assignment than others 
         - TWK Doesn't have online Class Recordings
+        - All faculty reviews/info is not here, for that, check the `braculeaks/bracu.cse/faculties.md`
 2. Don't miss classes.
     - Attend PBK/NLH sections even if you are in other sections 
 3. Follow These Lecture Plans
@@ -43,63 +45,88 @@
     3. Solve pastYear examQuestions
         - paowa i jay na, for this course.... 
 
-### Links
-- https://sites.google.com/bracu.ac.bd/cse260
-- Available LAB Rooms Schedule: https://docs.google.com/spreadsheets/d/1Kf6VryjdZyhrvnOl7KwTNOYCt1cKb0yOz98Iv9POkrQ
-- Tools:
-    - PBK's WIP: https://dlogic-sim.pages.dev/
-    - BRACU csePlayground: https://cseplayground.com/digitallogicdesign
-    - https://madformath.com/calculators/digital-systems/karnaugh-maps/karnaugh-map-solver
-    - https://booleanmaster.com/tools
-    - PBK Suggestions: 
-        - Numbet System .apk: https://drive.google.com/file/d/18boO7iZ9JRfjkBwvTSEgV4vyi51Y8ifO/view
-        - https://play.google.com/store/apps/details?id=hashan.haze.booleantt
-        - https://play.google.com/store/apps/details?id=com.vkpapps.booleanalgebra
-        - https://play.google.com/store/apps/details?id=karnagh.ammsoft.karnagh
-        - https://play.google.com/store/apps/details?id=nrapps.android.digitalcalculator
+### Tools
+- https://booleanmaster.com/tools
+- BRACU csePlayground: https://cseplayground.com/digitallogicdesign
+- PBK's WIP: https://dlogic-sim.pages.dev/
+- https://madformath.com/calculators/digital-systems/karnaugh-maps/karnaugh-map-solver
+- PBK Suggestions:
+    - Numbet System .apk: https://drive.google.com/file/d/18boO7iZ9JRfjkBwvTSEgV4vyi51Y8ifO/view
+    - https://play.google.com/store/apps/details?id=hashan.haze.booleantt
+    - https://play.google.com/store/apps/details?id=com.vkpapps.booleanalgebra
+    - https://play.google.com/store/apps/details?id=karnagh.ammsoft.karnagh
+    - https://play.google.com/store/apps/details?id=nrapps.android.digitalcalculator
+- PC Softwares
+    - https://sebastian.itch.io/digital-logic-sim [OpenSource]
+    - EveryCircuit
+    - TinkerCAD
+    - https://wokwi.com/
+    - CRUMB Circuit Simulation on Steam - 8$
+    - Turing Complete on Steam
+    - https://simulide.com/p/
+    - Proteus
+    - course doesn't "MUST REQUIRE" you to use any of these, but you should give at least one of these a try.
 
-- PBK               : [🔗][PBK.sheet]
-- NLH               : [🔗][NLH.sheet]
-- AFQ               : [🔗][AFQ.sheet]
-- 
-- NLH.Drive         : [🔗][NLH.drive]
-- ADD.Drive         : [🔗][ADD.drive]
-- MDF.Drive         : [🔗][MDF.drive]
-- LMI.Drive         : [🔗][LMI.drive]
-- ASAK.Drive        : [🔗][ASAK.drive]
-- 
-- MAJIJ             : [docx][MAJIJ.docs]
-- LMI               : [docx][LMI.docs]
-- 
+
+
+
+
+
+</br>
+</br>
+
+# All Resources
+Here are the links. But know that, I've already grabbed/downloaded all of these resources and added to this github repo
+
+### Central Resources
+- https://sites.google.com/bracu.ac.bd/cse260    
 - 0.DZK.Plan        : [🔗][0.DZK.plan]
 - 1.slides          : [🔗][1.slides]
 - 2.practiceSheet   : [🔗][2.practiceSheet]
 - 2.pSet.KMAP       : [🔗][2.pSet.KMAP]
-- Marks
-    - MSMA          : per person only individual grade viewer website
-    - PBK           : per person only individual grade viewer website
-    - LMI           : shared PDF in slack [added midTerm]
-    - MAJIJ         : probably shared grades through email....
-    - AFQ           : probably shared grades through email.... gotta collect from one of the students
-    - NLH           : [🔗][NLH.marks]
-    - RFF           : [🔗][RFF.marks]
-    - FIC           : [🔗][FIC.marks]
-    - MAO           : [🔗][MAO.marks]
-    - TWK           : [🔗][TWK.marks]
-    - MDF           : [🔗][MDF.marks]
-    - MAO           : [🔗][MAO.marks]
-    - ASAK          : [(Private)🔗][ASAK.marks]
-    - DZK           : [(Private)🔗][DZK.marks]
-    - ADD           : [16A][ADD.16A] [16B][ADD.16B]
-- Quiz & Assignment ANSWERS
-    1. MSMA: [quiz+assignment][MSMA.ans]
-    2. PBK : [quiz+assignment][PBK.ans]
-    3. ADD : [quiz+assignment][ADD.ans]
-    4. RFF : [quiz+assignment][RFF.ans]
-    5. DZK : [quiz][DZK.ans.quiz] [assignment][DZK.ans.ass]
-    5. AFQ : [quiz][AFQ.ans.quiz] [assignment][AFQ.ans.ass]
-    6. MAO : [quiz][MAO.ans.quiz]
-    7. MAJIJ : [docx][MAJIJ.docs]
+- 2.labs
+    - Available LAB Rooms Schedule: https://docs.google.com/spreadsheets/d/1Kf6VryjdZyhrvnOl7KwTNOYCt1cKb0yOz98Iv9POkrQ
+
+### Materials as per Faculty
+1. PBK               : [🔗][PBK.sheet]
+2. NLH               : [🔗][NLH.sheet] ➖ [Drive][NLH.drive]
+3. LMI               : [docx][LMI.docs] ➖ [Drive][LMI.drive]
+4. MAJIJ             : [docx][MAJIJ.docs]
+5. MSMA              : 💁‍♀️ nai
+6. ADD.Drive         : [🔗][ADD.drive]
+7. AFQ               : [🔗][AFQ.sheet]
+8. ASAK.Drive        : [🔗][ASAK.drive]🔒
+9. MDF.Drive         : [🔗][MDF.drive]
+
+### Quiz & Assignment ANSWERS
+1. PBK   : [quiz+assignment][PBK.ans]
+2. NLH   : 💁‍♀️ nai
+3. LMI   : same link
+4. MAJIJ : same link
+5. MSMA  : [quiz+assignment][MSMA.ans]
+6. ADD   : [quiz+assignment][ADD.ans]
+7. RFF   : [quiz+assignment][RFF.ans]
+8. DZK   : [quiz][DZK.ans.quiz] ➖ [assignment][DZK.ans.ass]
+9. AFQ   : [quiz][AFQ.ans.quiz] ➖ [assignment][AFQ.ans.ass]
+10. MAO  : [quiz][MAO.ans.quiz]
+
+### Marks
+- MSMA          : per person only individual grade viewer website
+- PBK           : per person only individual grade viewer website
+- LMI           : shared PDF in slack [added midTerm]
+- MAJIJ         : probably shared grades through email....
+- AFQ           : probably shared grades through email.... gotta collect from one of the students
+- NLH           : [🔗][NLH.marks]
+- RFF           : [🔗][RFF.marks]
+- FIC           : [🔗][FIC.marks]
+- MAO           : [🔗][MAO.marks]
+- TWK           : [🔗][TWK.marks]
+- MDF           : [🔗][MDF.marks]
+- MAO           : [🔗][MAO.marks]
+- ASAK          : [(Private)🔗][ASAK.marks]
+- DZK           : [(Private)🔗][DZK.marks]
+- ADD           : [16A][ADD.16A] [16B][ADD.16B]
+
 
 <!--========================================================================================================================-->
 
@@ -157,13 +184,13 @@
 
 
 
-### Must Read Articles
-8. Latches, Flip-Flops, State Diagrams, Clocks, Counters
-    1. https://blog.mbedded.ninja/electronics/circuit-design/digital-logic/latches-and-flip-flops/
-    2. https://www.cs.ucr.edu/~ehwang/courses/cs120b/flipflops.pdf
-    3. https://www.cs.kent.edu/~walker/classes/vlsi.s00/lectures/L06.pdf
-    4. https://web.ece.ucsb.edu/Faculty/Johnson/ECE152A/handouts/L6%20-%20Latches,%20the%20D%20Flip-Flop%20and%20Counter%20Design.pdf
-    5. https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Franger.uta.edu%2F~carroll%2Fcse2341%2Fsummer99%2Fpowerpoint%2520files%2Fchapter_6.ppt&wdOrigin=BROWSELINK
+
+
+
+
+
+
+
 
 
 ### 1.0.videos
@@ -248,6 +275,21 @@
 
 
 
+
+</br>
+</br>
+</br>
+
+# Extra Resources
+
+### Must Read Articles
+8. Latches, Flip-Flops, State Diagrams, Clocks, Counters
+    1. https://blog.mbedded.ninja/electronics/circuit-design/digital-logic/latches-and-flip-flops/
+    2. https://www.cs.ucr.edu/~ehwang/courses/cs120b/flipflops.pdf
+    3. https://www.cs.kent.edu/~walker/classes/vlsi.s00/lectures/L06.pdf
+    4. https://web.ece.ucsb.edu/Faculty/Johnson/ECE152A/handouts/L6%20-%20Latches,%20the%20D%20Flip-Flop%20and%20Counter%20Design.pdf
+    5. https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Franger.uta.edu%2F~carroll%2Fcse2341%2Fsummer99%2Fpowerpoint%2520files%2Fchapter_6.ppt&wdOrigin=BROWSELINK
+
 ### Past Year Lab Reports & Projects
 1. I Copy Pasted some inside `2.labs`
 1. Check Links in Acknowledgements / Sources
@@ -265,7 +307,6 @@
 7. https://github.com/mebmrauf/CSE260-Digital-Logic-Design
 8. https://github.com/Aznuv/BRACU-CSE260
 9. https://github.com/DeadboyTALHA/CSE260-Digital-Logic-Design
-
 
 
 </div>
